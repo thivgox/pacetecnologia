@@ -91,4 +91,131 @@
         box-sizing: border-box;
     }
 
+    /* Desenvolvimento do Projeto */
+    .proj-hero h1 {
+        font-size: 2rem;
+    }
+
+    .proj-hero-stats li {
+        flex: 1 1 40%;
+    }
+
+    .proj-lead {
+        margin-top: -1rem;
+    }
+
+    .proj-overview,
+    .proj-team,
+    .proj-increments {
+        grid-template-columns: 1fr;
+    }
+
+    .proj-box {
+        padding: 1.5rem 1.25rem;
+    }
+
+    .proj-dl > div {
+        grid-template-columns: 1fr;
+        gap: 0;
+    }
+
+    .proj-timeline {
+        padding-left: 2rem;
+    }
+
+    .proj-timeline::before {
+        left: 7px;
+    }
+
+    .proj-timeline-item::before {
+        left: -33px;
+    }
+
+    .proj-timeline-card {
+        padding: 1rem 1.1rem;
+    }
+
+    .proj-tab {
+        flex: 1 1 30%;
+        min-width: 0;
+        padding: 0.6rem 0.4rem;
+    }
+
+    .proj-tab-info {
+        font-size: 0.7rem;
+    }
+
+    .proj-panel {
+        padding: 1.25rem 1rem;
+    }
+
+    .proj-panel-head h3 {
+        font-size: 1.25rem;
+    }
+
+    /* Tabelas viram cartões empilhados */
+    .proj-table thead {
+        display: none;
+    }
+
+    .proj-table,
+    .proj-table tbody,
+    .proj-table tr,
+    .proj-table td {
+        display: block;
+        width: 100% !important;
+    }
+
+    .proj-table tr {
+        margin-bottom: 1rem;
+        padding: 0.5rem 0;
+        background: var(--white) !important;
+        border: 1px solid #e2e8f0;
+        border-radius: var(--border-radius);
+    }
+
+    .proj-table td {
+        padding: 0.4rem 1rem;
+        border-bottom: 0;
+    }
+
+    .proj-table td::before {
+        content: attr(data-label);
+        display: block;
+        margin-bottom: 2px;
+        font-size: 0.7rem;
+        font-weight: 600;
+        letter-spacing: 1px;
+        text-transform: uppercase;
+        color: var(--primary-color);
+    }
+
+    .proj-ata summary {
+        gap: 0.9rem;
+        padding: 1rem;
+    }
+
+    .proj-ata-date {
+        width: 60px;
+    }
+
+    .proj-ata-title {
+        font-size: 1rem;
+    }
+
+    .proj-ata-body {
+        padding: 0 1rem 1.25rem;
+    }
+
+    .proj-ata-tasks li {
+        grid-template-columns: 1fr;
+        gap: 0.2rem;
+    }
+
+    .proj-ata-actions .btn,
+    .proj-cta-actions .btn {
+        width: 100%;
+        text-align: center;
+    }
+
 }
