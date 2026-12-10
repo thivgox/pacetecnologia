@@ -21,8 +21,12 @@
             <h2 style="color: var(--secondary-color); margin-bottom: 1rem;">Case em Desenvolvimento</h2>
             
             <p style="color: var(--text-color); margin-bottom: 1.5rem; line-height: 1.6;">
-                Nossa equipe está trabalhando nos requisitos e no desenvolvimento da solução web da <strong>Lanchonete Minerva</strong>. Em breve, você poderá acompanhar todos os detalhes e o resultado final desta entrega.
+                Nossa equipe está desenvolvendo a solução web da <strong>Lanchonete Minerva</strong> em sprints. Acompanhe as etapas do projeto, as atas das reuniões e as entregas parciais de cada sprint.
             </p>
+
+            <a href="desenvolvimento-projeto.php" class="btn" style="text-decoration: none; font-size: 1rem; padding: 14px 28px;">
+                📋 Acompanhar o Desenvolvimento →
+            </a>
 
             <hr style="border: 0; border-top: 1px solid #e2e8f0; margin: 2rem 0;">
 

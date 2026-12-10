@@ -10,7 +10,7 @@ include 'includes/header.php'; ?>
 </section>
 
 <!-- Destaques Section (Fundo Claro + Cards Brancos) -->
-<section class="section-padding bg-light">
+<section id="destaques" class="section-padding bg-light">
     <div class="container">
         <h2 class="section-title">Destaques</h2>
         <div class="card-grid destaques-grid">
@@ -35,6 +35,14 @@ include 'includes/header.php'; ?>
                 <p>Cardápio digital interativo e presença online desenvolvida para valorizar o comércio local.</p>
                 <a href="lanchonete-minerva.php"
                     style="color: var(--primary-color); margin-top: auto; font-weight: 600;">Acompanhar o Case →</a>
+            </div>
+
+            <div class="card white-card">
+                <span class="tag tag-soft" style="margin-bottom: 10px; width: fit-content;">📋 Diário do Projeto</span>
+                <h3>Desenvolvimento do Projeto</h3>
+                <p>Etapas, sprints, atas das reuniões e entregas parciais do cardápio digital da Lanchonete Minerva.</p>
+                <a href="desenvolvimento-projeto.php"
+                    style="color: var(--primary-color); margin-top: auto; font-weight: 600;">Ver sprints e atas →</a>
             </div>
 
         </div>
